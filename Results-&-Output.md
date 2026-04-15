@@ -5,22 +5,17 @@
 ## 🖼️ Screenshots
 
 ### Landing Page — Hero Section
-![Hero](./screenshots/hero.png)
-*The landing page hero with the core value proposition and CTA.*
+![hero](https://github.com/user-attachments/assets/1f08b6c3-0645-4ae3-9326-d26734daf35f)
 
 ---
 
 ### Landing Page — Features Overview
-![Features](./screenshots/features.png)
-*The five key feature cards: Chat with Disha, AI Resume Builder, Smart Cover Letters, Mock Interviews & Tracking, and Industry Insights Dashboard.*
+![features](https://github.com/user-attachments/assets/2078efff-88df-456f-b7b7-3dbe58a42cc6)
 
 ---
 
 ### Landing Page — Call to Action
-![CTA](./screenshots/cta.png)
-*The bottom CTA section with the Disha chatbot floating widget visible.*
-
-> 📌 **Note:** Add screenshots of the authenticated dashboard, resume builder, interview analytics, and industry insights pages here as you capture them.
+![cta](https://github.com/user-attachments/assets/7d908105-a8dd-4839-ac0c-be773137a219)
 
 ---
 
