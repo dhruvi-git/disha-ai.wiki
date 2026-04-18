@@ -20,7 +20,7 @@
 
 | | Link |
 |---|---|
-| 🗂️ GitHub Repository | [dhruvi-git/disha.ai](https://github.com/dhruvi-git/disha.ai) |
+| 🗂️ GitHub Repository | [dhruvi-git/disha-ai](https://github.com/dhruvi-git/disha-ai) |
 | 🌐 Live Demo | [disha-ai-gold.vercel.app](https://disha-ai-gold.vercel.app/) |
 
 ---
